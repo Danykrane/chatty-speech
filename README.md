@@ -69,6 +69,8 @@ build/release/gui/application/chatty_gui.app/Contents/MacOS/chatty_gui samples/q
 Все фразы сказаны одним голосом Supertonic 3. Русские и английские озвучила сама программа (`chatty_cli speak`).
 Остальные языки сделаны той же моделью напрямую: программа их пока не поддерживает.
 
+**GitHub включает ролики без звука: нажмите play и значок динамика рядом.**
+
 <table>
 <tr>
 <td width="50%"><b>Русский</b><br>Привет! Я Чатти. Давай поиграем в города, я начну: Архангельск.<video src="https://github.com/user-attachments/assets/63cff5ef-2f6f-4271-8154-e0eb8737ff70"></video></td>
