@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sql/recordings.sql</file>
+        <file>sql/utterances.sql</file>
+    </qresource>
+</RCC>

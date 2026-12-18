@@ -1,0 +1,3 @@
+add_executable(handlers_test handlers_test.cc)
+target_link_libraries(handlers_test ApplicationHandlers GTest::gmock_main)
+gtest_discover_tests(handlers_test)

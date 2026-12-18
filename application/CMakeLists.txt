@@ -1,0 +1,7 @@
+add_subdirectory(libs/solver)
+add_subdirectory(libs/models)
+add_subdirectory(cli)
+if (CHATTY_BUILD_GUI)
+    add_subdirectory(libs/handlers)
+    add_subdirectory(libs/views)
+endif ()
