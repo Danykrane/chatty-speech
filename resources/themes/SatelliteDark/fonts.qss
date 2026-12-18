@@ -1,0 +1,31 @@
+/* Global font for the SatelliteDark theme.
+ *
+ * Noto Sans SemiCondensed is the primary face — bundled as application
+ * resource in :/fonts/noto_sans/ and registered by ThemeLoader on first
+ * use. The fallbacks cover dev environments where the bundle is missing
+ * or stripped (test harnesses). Sizes are kept slightly larger than the
+ * Qt default for dense panels of telemetry data. */
+* {
+    font-family: "Noto Sans SemiCondensed", "Segoe UI", "Inter", "Helvetica Neue", "Arial", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+QLabel[kind="title"],
+QHeaderView::section,
+QTabBar::tab,
+QDockWidget::title {
+    font-family: "Noto Sans SemiCondensed", "Segoe UI Semibold", "Segoe UI", "Inter", sans-serif;
+    font-weight: 600;
+}
+
+QPushButton,
+QToolButton,
+QLineEdit,
+QComboBox,
+QAbstractItemView {
+    font-family: "Noto Sans SemiCondensed", "Segoe UI", "Inter", "Helvetica Neue", "Arial", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+}

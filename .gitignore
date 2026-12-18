@@ -1,0 +1,7 @@
+/build/
+/models/
+/dataset/
+/submission/
+CMakeUserPresets.json
+.DS_Store
+__pycache__/

@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/themes/SatelliteLight">
+        <file alias="style.qss">style.qss</file>
+        <file alias="fonts.qss">fonts.qss</file>
+    </qresource>
+    <qresource prefix="/themes/SatelliteLight/Toolbar">
+        <file alias="tab-close.svg">Toolbar/tab-close.svg</file>
+    </qresource>
+</RCC>

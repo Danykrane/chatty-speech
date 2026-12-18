@@ -1,0 +1,28 @@
+/* SatelliteLight inherits the same typographic stack as SatelliteDark —
+ * the theme switch is purely about colour, not typography. Kept as a
+ * separate file so the load path mirrors the dark theme's
+ * (fonts.qss + style.qss). */
+* {
+    font-family: "Noto Sans SemiCondensed", "Segoe UI", "Inter", "Helvetica Neue", "Arial", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+QLabel[kind="title"],
+QHeaderView::section,
+QTabBar::tab,
+QDockWidget::title {
+    font-family: "Noto Sans SemiCondensed", "Segoe UI Semibold", "Segoe UI", "Inter", sans-serif;
+    font-weight: 600;
+}
+
+QPushButton,
+QToolButton,
+QLineEdit,
+QComboBox,
+QAbstractItemView {
+    font-family: "Noto Sans SemiCondensed", "Segoe UI", "Inter", "Helvetica Neue", "Arial", sans-serif;
+    font-size: 12px;
+    font-style: normal;
+}

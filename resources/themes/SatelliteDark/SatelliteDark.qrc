@@ -1,0 +1,38 @@
+<RCC>
+    <qresource prefix="/themes/SatelliteDark">
+        <file alias="style.qss">style.qss</file>
+        <file alias="fonts.qss">fonts.qss</file>
+    </qresource>
+    <qresource prefix="/themes/SatelliteDark/CheckBox">
+        <file alias="normal.png">CheckBox/normal.png</file>
+        <file alias="hovered.png">CheckBox/hovered.png</file>
+        <file alias="disabled.png">CheckBox/disabled.png</file>
+        <file alias="normal_check.png">CheckBox/normal_check.png</file>
+        <file alias="hovered_check.png">CheckBox/hovered_check.png</file>
+        <file alias="disabled_check.png">CheckBox/disabled_check.png</file>
+        <file alias="normal_check_middle.png">CheckBox/normal_check_middle.png</file>
+        <file alias="tick.svg">CheckBox/tick.svg</file>
+        <file alias="hovered_check_middle.png">CheckBox/hovered_check_middle.png</file>
+        <file alias="disabled_check_middle.png">CheckBox/disabled_check_middle.png</file>
+    </qresource>
+    <qresource prefix="/themes/SatelliteDark/RadioButton">
+        <file alias="normal.png">RadioButton/normal.png</file>
+        <file alias="hovered.png">RadioButton/hovered.png</file>
+        <file alias="disabled.png">RadioButton/disabled.png</file>
+        <file alias="normal_check.png">RadioButton/normal_check.png</file>
+        <file alias="hovered_check.png">RadioButton/hovered_check.png</file>
+        <file alias="disabled_check.png">RadioButton/disabled_check.png</file>
+    </qresource>
+    <qresource prefix="/themes/SatelliteDark/TreeView">
+        <file alias="branch-closed.svg">TreeView/branch-closed.svg</file>
+        <file alias="branch-open.svg">TreeView/branch-open.svg</file>
+    </qresource>
+    <qresource prefix="/themes/SatelliteDark/Toolbar">
+        <file alias="chevron-left.svg">Toolbar/chevron-left.svg</file>
+        <file alias="chevron-right.svg">Toolbar/chevron-right.svg</file>
+        <file alias="caret-up.svg">Toolbar/caret-up.svg</file>
+        <file alias="caret-down.svg">Toolbar/caret-down.svg</file>
+        <file alias="calendar.svg">Toolbar/calendar.svg</file>
+        <file alias="tab-close.svg">Toolbar/tab-close.svg</file>
+    </qresource>
+</RCC>

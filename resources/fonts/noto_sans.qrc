@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/fonts/noto_sans">
+        <file alias="NotoSans_SemiCondensed-Regular.ttf">noto_sans/NotoSans_SemiCondensed-Regular.ttf</file>
+        <file alias="NotoSans_SemiCondensed-Medium.ttf">noto_sans/NotoSans_SemiCondensed-Medium.ttf</file>
+        <file alias="NotoSans_SemiCondensed-SemiBold.ttf">noto_sans/NotoSans_SemiCondensed-SemiBold.ttf</file>
+        <file alias="NotoSans_SemiCondensed-Bold.ttf">noto_sans/NotoSans_SemiCondensed-Bold.ttf</file>
+    </qresource>
+</RCC>

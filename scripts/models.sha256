@@ -1,0 +1,9 @@
+53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b  3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx
+af4b2b18119edd8886f7f1707e425fdf6d33b04fecee10694946c097b75073d2  sherpa-onnx-nemo-transducer-punct-giga-am-v4-ru-en-2026-11-28/decoder.onnx
+fb46dc31e87e4984dae9a2505dceb2cb9bf7b45dc12992dd09425dc0a773ce9d  sherpa-onnx-nemo-transducer-punct-giga-am-v4-ru-en-2026-11-28/encoder.int8.onnx
+5dd00da87105cefba92ee239a04d6e1fdb8b22c3e8240223aa435da732828aee  sherpa-onnx-nemo-transducer-punct-giga-am-v4-ru-en-2026-11-28/joiner.onnx
+4af4f59269ff664ea6a55838b12fa0cb5e07bd5e019202b4d38b3fbc9275e923  sherpa-onnx-nemo-transducer-punct-giga-am-v4-ru-en-2026-11-28/tokens.txt
+c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db  sherpa-onnx-supertonic-3-tts-int8-2026-05-11/duration_predictor.int8.onnx
+c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff  sherpa-onnx-supertonic-3-tts-int8-2026-05-11/text_encoder.int8.onnx
+20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd  sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vector_estimator.int8.onnx
+e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152  sherpa-onnx-supertonic-3-tts-int8-2026-05-11/vocoder.int8.onnx

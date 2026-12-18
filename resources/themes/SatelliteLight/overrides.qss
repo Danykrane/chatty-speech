@@ -1,0 +1,156 @@
+/* SatelliteLight hand-curated overrides.
+ *
+ * Selectors in this file are appended to the auto-generated
+ * style.qss by scripts/build_light_theme.py. Use this file for
+ * adjustments that don't follow the simple dark->light hex map:
+ *
+ *   * Splitter handles want to be MORE contrast than border-subtle
+ *     in light (otherwise they vanish on the white surface).
+ *   * The QWindowKit chrome bar uses `transparent` in dark so the
+ *     custom-painted title strip blends with the main window. In
+ *     light, transparent reads as a missing element — we paint it
+ *     with a subtle darker shade so the bar is clearly the chrome.
+ *
+ * Keep this list short; if an override repeats more than three
+ * times it probably belongs in the role-driven mapping in
+ * build_light_theme.py instead.
+ */
+
+/* --- Splitter handles AND QMainWindow dock separators (both orientations):
+ *      darker than border-subtle so they read as actual draggable strips
+ *      on the white panel background. Orientation pseudo-states get
+ *      explicit overrides too — without them, the autogen `:horizontal`
+ *      / `:vertical` rules don't pick up the override colour on every
+ *      Qt build. --- */
+QSplitter::handle,
+QSplitter::handle:horizontal,
+QSplitter::handle:vertical {
+    background-color: #8C97A8;
+}
+QSplitter::handle:hover {
+    background-color: #5B6573;
+}
+QMainWindow::separator,
+QMainWindow::separator:horizontal,
+QMainWindow::separator:vertical {
+    background-color: #8C97A8;
+}
+QMainWindow::separator:hover {
+    background-color: #5B6573;
+}
+
+/* --- QWindowKit chrome bar: give the title strip a clearly darker
+ *      band so the window controls / settings gear (light-stroked
+ *      icons inherited from the dark variant) stand out against the
+ *      light body. A noticeably tinted slate-blue keeps the chrome
+ *      readable side-by-side with the white workspace. --- */
+gui--platform--core--widget--WindowBarWidget[bar-active=true] {
+    background-color: #8C97A8;
+    border: none;
+}
+gui--platform--core--widget--WindowBarWidget[bar-active=false] {
+    background-color: #A8B3C2;
+    border: none;
+}
+gui--platform--core--widget--WindowBarWidget>QLabel#window-title-label {
+    color: #1A2333;
+}
+
+/* --- Bottom log panel: matching darker chrome on the bottom edge,
+ *      mirrors what the title strip does at the top. The 1px top border
+ *      uses the same slate as the splitter handles so the horizontal
+ *      divider above the log strip reads consistently with the
+ *      vertical ones. --- */
+QWidget#log_panel {
+    background-color: #D6DCE5;
+    border-top: 1px solid #8C97A8;
+}
+
+/* --- QTableView hover: the dark-source hover hex maps to a tone
+ *      indistinguishable from the table background on light. Bump it
+ *      to a clearly darker gray-blue so row tracking is visible. --- */
+QTableView::item:hover {
+    background-color: #CFD6DF;
+    border-bottom-color: #B5BCC6;
+}
+QTableView#recent_projects_table_view::item:hover {
+    background-color: #CFD6DF;
+    border-bottom-color: #B5BCC6;
+}
+
+/* --- Search frame: dark-source surface hex (#0F151F → #F4F6FA in light)
+ *      is almost identical to the body background, so the input rectangle
+ *      vanishes. Tint it noticeably darker and put a clear border so
+ *      the search field reads as a distinct affordance. --- */
+QFrame#frmSearch {
+    background-color: #DDE3EC;
+    border: 1px solid #8C97A8;
+}
+QFrame#frmSearch:hover {
+    border-color: #5B6573;
+}
+QLineEdit#lndtSearch {
+    color: #1A2333;
+}
+
+/* --- Tab close button: the dark-theme SVG strokes the X in #F2F6FC
+ *      (near-white) — invisible on the light tab. Swap to the dark-
+ *      stroked variant shipped under SatelliteLight/Toolbar. --- */
+QTabBar::close-button {
+    image: url(:/themes/SatelliteLight/Toolbar/tab-close.svg);
+}
+
+/* --- Region dividers (NOT splitters): the toolbar's right border,
+ *      QFrame::HLine and QFrame::VLine instances map to faint #D3D8E0
+ *      from the dark source. Make them clearly visible at #8C97A8 so
+ *      the chrome reads as distinct zones, like gundalf studio. --- */
+QToolBar#workspace_toolbar {
+    border-right: 2px solid #8C97A8;
+}
+QFrame[frameShape="4"],
+QFrame[frameShape="5"],
+Line {
+    color: #8C97A8;
+    background-color: #8C97A8;
+}
+QTabWidget::pane {
+    border-top: 2px solid #8C97A8;
+}
+/* Continuation of the same horizontal header divider on the dock side
+ * — without this override the dock title's bottom border keeps the
+ * dark→light mapped colour (#D3D8E0), which is too faint to read as
+ * a divider on the light body. */
+QDockWidget::title {
+    border-bottom-color: #8C97A8;
+}
+
+/* --- Popup menu hover: the generated light value is too close to the
+ *      popup background, so use the same visible gray-blue hover as the
+ *      project selection tables. --- */
+QMenu::item:selected {
+    background-color: #CFD6DF;
+    color: #1A2333;
+}
+
+/* --- Tree view hover: match the project tables so hovered tree rows
+ *      remain visible on the light project panel background. --- */
+QTreeView::item:hover {
+    background-color: #CFD6DF;
+}
+
+/* --- Dialog action buttons: keep OK as the accent action and make
+ *      Cancel a clearly separate neutral-gray action in light mode. --- */
+QDialog QPushButton#cancel_button {
+    background-color: #DDE3EC;
+    color: #1A2333;
+    border-color: #8C97A8;
+}
+QDialog QPushButton#cancel_button:hover {
+    background-color: #CFD6DF;
+    border-color: #5B6573;
+    color: #1A2333;
+}
+QDialog QPushButton#cancel_button:pressed {
+    background-color: #C3CCD8;
+    border-color: #0E7F92;
+}
