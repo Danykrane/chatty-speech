@@ -69,20 +69,30 @@ build/release/gui/application/chatty_gui.app/Contents/MacOS/chatty_gui samples/q
 Все фразы сказаны одним голосом Supertonic 3. Русские и английские озвучила сама программа (`chatty_cli speak`).
 Остальные языки сделаны той же моделью напрямую: программа их пока не поддерживает.
 
-| Послушать | Язык | Текст |
-|---|---|---|
-| [ru_greeting.wav](samples/voices/ru_greeting.wav) | русский | Привет! Я Чатти. Давай поиграем в города, я начну: Архангельск. |
-| [ru_numbers.wav](samples/voices/ru_numbers.wav) | русский, числа | Сегодня 18 декабря, на улице 7 градусов мороза, а урок начнется в 15:30. |
-| [en_greeting.wav](samples/voices/en_greeting.wav) | английский | Hi! I am Chatty. What would you like to talk about today? |
-| [en_numbers.wav](samples/voices/en_numbers.wav) | английский, числа | The library opens at 9:30, and it is only 5 minutes away. |
-| [de_greeting.wav](samples/voices/de_greeting.wav) | немецкий | Hallo! Ich bin Chatty. Wollen wir heute zusammen ein Spiel spielen? |
-| [fr_greeting.wav](samples/voices/fr_greeting.wav) | французский | Bonjour ! Je suis Chatty. Veux-tu écouter une histoire avant de dormir ? |
-| [es_greeting.wav](samples/voices/es_greeting.wav) | испанский | ¡Hola! Soy Chatty. Hoy vamos a aprender cinco palabras nuevas. |
-| [it_greeting.wav](samples/voices/it_greeting.wav) | итальянский | Ciao! Sono Chatty. Vuoi ascoltare una storia sulle stelle? |
-| [pt_greeting.wav](samples/voices/pt_greeting.wav) | португальский | Olá! Eu sou o Chatty. Vamos aprender uma música nova hoje? |
-| [ja_greeting.wav](samples/voices/ja_greeting.wav) | японский | こんにちは。チャッティです。今日は何をして遊びましょうか。 |
+<table>
+<tr>
+<td width="50%"><b>Русский</b><br>Привет! Я Чатти. Давай поиграем в города, я начну: Архангельск.<video src="https://github.com/user-attachments/assets/63cff5ef-2f6f-4271-8154-e0eb8737ff70"></video></td>
+<td width="50%"><b>Русский, числа</b><br>Сегодня 18 декабря, на улице 7 градусов мороза, а урок начнется в 15:30.<video src="https://github.com/user-attachments/assets/91b4ef73-1503-4d01-927a-e4ac4e25df2a"></video></td>
+</tr>
+<tr>
+<td width="50%"><b>Английский</b><br>Hi! I am Chatty. What would you like to talk about today?<video src="https://github.com/user-attachments/assets/a5422e82-b14f-4aff-9b67-3ca368a137d9"></video></td>
+<td width="50%"><b>Английский, числа</b><br>The library opens at 9:30, and it is only 5 minutes away.<video src="https://github.com/user-attachments/assets/957289dd-7254-4637-a85b-8b4365975a39"></video></td>
+</tr>
+<tr>
+<td width="50%"><b>Немецкий</b><br>Hallo! Ich bin Chatty. Wollen wir heute zusammen ein Spiel spielen?<video src="https://github.com/user-attachments/assets/c5733e7c-f8cb-4a21-b8d8-36948cf9b6c9"></video></td>
+<td width="50%"><b>Французский</b><br>Bonjour ! Je suis Chatty. Veux-tu écouter une histoire avant de dormir ?<video src="https://github.com/user-attachments/assets/a7f397af-d0bb-4aba-92ae-6bd48c980374"></video></td>
+</tr>
+<tr>
+<td width="50%"><b>Испанский</b><br>¡Hola! Soy Chatty. Hoy vamos a aprender cinco palabras nuevas.<video src="https://github.com/user-attachments/assets/e5e1d5f9-a74d-4b16-ac71-f8ef799bb81e"></video></td>
+<td width="50%"><b>Итальянский</b><br>Ciao! Sono Chatty. Vuoi ascoltare una storia sulle stelle?<video src="https://github.com/user-attachments/assets/67c45899-9923-4569-95de-cb3501cc3ec1"></video></td>
+</tr>
+<tr>
+<td width="50%"><b>Португальский</b><br>Olá! Eu sou o Chatty. Vamos aprender uma música nova hoje?<video src="https://github.com/user-attachments/assets/97c16200-eb16-4794-9a44-5d371c03aaaa"></video></td>
+<td width="50%"><b>Японский</b><br>こんにちは。チャッティです。今日は何をして遊びましょうか。<video src="https://github.com/user-attachments/assets/0597a291-ff6d-42de-8bac-9f5e406eccb5"></video></td>
+</tr>
+</table>
 
-Озвучить заново: `samples/make_voices.py`.
+Исходные wav лежат в `samples/voices`, озвучить заново: `samples/make_voices.py`.
 
 ## Метрики
 
