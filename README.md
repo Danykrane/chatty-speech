@@ -64,6 +64,26 @@ build/release/gui/application/chatty_gui.app/Contents/MacOS/chatty_gui samples/q
 Поверх речи робота программа иногда слышит лишние короткие слова («No.», «Стоп.»). На этих записях это тоже видно,
 см. «Известные ограничения».
 
+## Голос робота
+
+Все фразы сказаны одним голосом Supertonic 3. Русские и английские озвучила сама программа (`chatty_cli speak`).
+Остальные языки сделаны той же моделью напрямую: программа их пока не поддерживает.
+
+| Послушать | Язык | Текст |
+|---|---|---|
+| [ru_greeting.wav](samples/voices/ru_greeting.wav) | русский | Привет! Я Чатти. Давай поиграем в города, я начну: Архангельск. |
+| [ru_numbers.wav](samples/voices/ru_numbers.wav) | русский, числа | Сегодня 18 декабря, на улице 7 градусов мороза, а урок начнется в 15:30. |
+| [en_greeting.wav](samples/voices/en_greeting.wav) | английский | Hi! I am Chatty. What would you like to talk about today? |
+| [en_numbers.wav](samples/voices/en_numbers.wav) | английский, числа | The library opens at 9:30, and it is only 5 minutes away. |
+| [de_greeting.wav](samples/voices/de_greeting.wav) | немецкий | Hallo! Ich bin Chatty. Wollen wir heute zusammen ein Spiel spielen? |
+| [fr_greeting.wav](samples/voices/fr_greeting.wav) | французский | Bonjour ! Je suis Chatty. Veux-tu écouter une histoire avant de dormir ? |
+| [es_greeting.wav](samples/voices/es_greeting.wav) | испанский | ¡Hola! Soy Chatty. Hoy vamos a aprender cinco palabras nuevas. |
+| [it_greeting.wav](samples/voices/it_greeting.wav) | итальянский | Ciao! Sono Chatty. Vuoi ascoltare una storia sulle stelle? |
+| [pt_greeting.wav](samples/voices/pt_greeting.wav) | португальский | Olá! Eu sou o Chatty. Vamos aprender uma música nova hoje? |
+| [ja_greeting.wav](samples/voices/ja_greeting.wav) | японский | こんにちは。チャッティです。今日は何をして遊びましょうか。 |
+
+Озвучить заново: `samples/make_voices.py`.
+
 ## Метрики
 
 Закрытый набор из 698 записей, обучение и настройка на нем не велись. Apple M1 Pro, распознавание в 2 потока.
