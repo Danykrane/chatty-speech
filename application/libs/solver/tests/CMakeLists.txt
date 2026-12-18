@@ -1,0 +1,3 @@
+add_executable(solver_test front_end_test.cc pronunciation_test.cc speech_session_test.cc text_test.cc)
+target_link_libraries(solver_test ApplicationSolver GTest::gmock_main)
+gtest_discover_tests(solver_test)
